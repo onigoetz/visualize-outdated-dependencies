@@ -21,7 +21,7 @@
 	"dependencies": {
 		"@yarnpkg/lockfile": "1.1.0",
 		"arg": "5.0.2",
-		"cache-manager": "7.2.9",
+		"cache-manager": "7.2.12",
 		"cache-manager-fs-hash": "3.0.0",
 		"cli-progress": "3.12.0",
 		"npm-pick-manifest": "12.0.0",
@@ -33,7 +33,7 @@
 	},
 	"bin": "src/bin.js",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@vitest/coverage-v8": "^5.0.0",
 		"vite": "^8.0.0",
 		"vitest": "^5.0.0"
